@@ -1,0 +1,10 @@
+{"timestamp":"2026-10-04T17:39:52.378896Z","level":"INFO","fields":{"message":"identity verification result","api_host":"https://api.gdsfactory.com/","phase":"verify_api_key","status":"no_key"},"target":"gfp::identity::service"}
+{"timestamp":"2026-10-04T17:39:52.380258Z","level":"INFO","fields":{"message":"watching","path":"/Users/schmazzle/Documents/GitHub/linque-tech.github.io"},"target":"gfp::serve::tasks::file_watcher"}
+{"timestamp":"2026-10-04T17:39:52.380578Z","level":"INFO","fields":{"message":"nyanlib scheduler started","path":"/Users/schmazzle/Documents/GitHub/linque-tech.github.io/build/models.nyanlib"},"target":"gfp::serve::tasks::nyanlib"}
+{"timestamp":"2026-10-04T17:39:52.380597Z","level":"INFO","fields":{"message":"nyanlib scheduler stage","stage":"WaitingForIndex"},"target":"gfp::serve::tasks::nyanlib"}
+{"timestamp":"2026-10-04T17:39:52.381028Z","level":"INFO","fields":{"message":"indexed files","count":0},"target":"gfp::factory::indexing::indexer"}
+{"timestamp":"2026-10-04T17:39:52.381355Z","level":"INFO","fields":{"message":"prepared completed-index PDK runtime specs","pdk_count":0,"dschematic_pdk_count":0,"elapsed_ms":0},"target":"gfp::serve::tasks::indexer_bridge"}
+{"timestamp":"2026-10-04T17:39:52.381368Z","level":"INFO","fields":{"message":"nyanlib scheduler stage","stage":"Dschematic"},"target":"gfp::serve::tasks::nyanlib"}
+{"timestamp":"2026-10-04T17:39:52.381389Z","level":"INFO","fields":{"message":"bulk dschematic pass complete","pdk_count":0,"elapsed_ms":0},"target":"gfp::serve::tasks::nyanlib"}
+{"timestamp":"2026-10-04T17:39:52.383898Z","level":"INFO","fields":{"message":"nyanlib scheduler stage","stage":"Finished"},"target":"gfp::serve::tasks::nyanlib"}
+{"timestamp":"2026-10-04T17:39:52.384086Z","level":"INFO","fields":{"message":"nyanlib generated","path":"/Users/schmazzle/Documents/GitHub/linque-tech.github.io/build/models.nyanlib"},"target":"gfp::serve::tasks::nyanlib"}
