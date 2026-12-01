@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "slug": "hardware-electrical-engineer",
+    "title": "Hardware Electrical Engineer",
+    "location": "Munich, Germany",
+    "type": "Full-Time",
+    "date": "2026-11-27",
+    "excerpt": "Design embedded network hardware combining custom photonic and electronic ICs, from mixed-signal and RF design to FPGA integration.",
+    "subject": "Hardware Electrical Engineer"
+  },
+  {
+    "slug": "technical-product-manager-optical-networking",
+    "title": "Technical Product Manager – Optical Networking",
+    "location": "Munich, Germany",
+    "type": "Full-Time",
+    "date": "2026-11-19",
+    "excerpt": "Be the voice of the customer for our optical networking products, working with hyperscalers and AI cloud providers to shape requirements and roadmap.",
+    "subject": "Technical Product Manager – Optical Networking"
+  }
+]
